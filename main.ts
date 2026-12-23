@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Broken Resolution — one line for make.fun bounty u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.
-// Joke design: The self-congratulatory logic is the joke: the reward for one good day cancels the resolution on day two.
+// Joke design: Revised — "surviving my own cooking" makes the one good day sound like an ordeal worth celebrating with takeout.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -9,10 +9,9 @@ const LIMIT = 160;
 // The line is assembled from clause-sized parts so each beat can be
 // read (and tuned) on its own; joined, they form exactly one line.
 const parts: string[] = [
-  "My resolution was no takeout in ",
-  "January. I broke it on the 2nd, ",
-  "ordering dumplings to celebrate ",
-  "cooking at home on the 1st.",
+  "I resolved no takeout in January, lasted ",
+  "until the 2nd, then ordered dumplings to ",
+  "celebrate surviving my own cooking on the 1st.",
 ];
 
 const line = parts.join("");
